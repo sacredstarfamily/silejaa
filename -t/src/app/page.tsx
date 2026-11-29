@@ -3,6 +3,7 @@
 import {useEffect, useRef, useState} from 'react';
 import { createTimeline, createTimer, animate, svg, utils } from 'animejs';
 import SplashScreen from './components/SplashScreen';
+import UselessWallet from './components/UselessWallet';
 
 export default function Home() {
   const [isLoading, setIsLoading] = useState(true);
@@ -133,7 +134,8 @@ timeline.add({
 
     
       </div>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
+      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center pb-8">
+        <UselessWallet />
       </footer>
 
     </>
